@@ -43,6 +43,8 @@ module clk_gating_latch (
     output wire clk_out
 );
 
+// VeriQuest rebuild demo (to be reverted): a comment that moves the lines below it
+
 // use clock buffer on FPGA
 // note that not all FPGAs have enough of these available
 // so we use the latch as a fallback on certain boards (e.g., vc707)

@@ -48,6 +48,10 @@ parameter ALARM_THRESHOLD = 7'd100;
 
 reg [COUNTER_WIDTH-1:0] count_f, count_next;
 
+// VeriQuest rebuild demo (to be reverted): one new signal, driven by trigger
+wire vq_demo_alarm_seen;
+assign vq_demo_alarm_seen = trigger;
+
 /********************/
 /* Sequential Logic */
 /********************/
